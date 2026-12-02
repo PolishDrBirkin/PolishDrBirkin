@@ -16,7 +16,8 @@
 <p align="center"> <img width="356" height="34" alt="Zrzut ekranu 2026-09-23 110903" src="https://github.com/user-attachments/assets/7efaab52-703f-41bf-9a19-0e705783ffed" />
 <p align="center"> <img width="525" height="38" alt="Zrzut ekranu 2026-09-23 110932" src="https://github.com/user-attachments/assets/8aba1bb1-c863-451a-a90a-ea9d2accfc22" />
 <p align="center"> <img width="610" height="50" alt="image" src="https://github.com/user-attachments/assets/59ad2c6e-2080-4b08-8287-ecd2e551a947" />
-  
+<p align="center"> <img width="370" height="32" alt="image" src="https://github.com/user-attachments/assets/4141fd06-6c86-435f-92c5-0328e4edacbd" />
+
 <p align="center"> <img width="200" height="220" alt="image" src="https://github.com/user-attachments/assets/0496836e-46b0-4d96-b626-fe432ec25221" /> <img width="160" height="220" alt="image" src="https://github.com/user-attachments/assets/3622185b-957d-4cfe-b944-8fc93214c688">
   
 #### <p align="center"> CREDITS: Casanova stickers by @soilgrub on bluesky, do not reuse please! The drawing above is by Underfellx on tumblr!
