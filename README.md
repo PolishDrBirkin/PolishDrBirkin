@@ -1,6 +1,8 @@
 ### <p align="center"> A friend of mine is trying to gain money for his transition, if you can, please support him by buying a [comission!](https://x.com/rosesysss/status/2109422834728735057?s=20)
 ### <p align="center"> I don't really do stuff anymore, [The rise and fall of Spamton G Spamton](https://archiveofourown.org/works/84337401/chapters/222445541) may become abandoned
-<p align="center"> Dropping info soon I'll remake the whole page + straw and ata ok
+### <p align="center"> Dropping info for now, soon I'll remake the whole page + straw and ata ok
+
+---
 
 <img align="right" width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/18b940bc-5a23-44e7-bffa-f08fa5ea8f84" />
 
