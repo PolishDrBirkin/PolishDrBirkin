@@ -18,6 +18,8 @@
 
   - Big Dfn Spamton/Casanova fan if you're a casanova pony I'll prob come to compliment you I'm #nr1 polish dfn spamton fan
 
+  - Dni if you're a weirdo or an asshole, I hide freely so don't attack me over it. Very rude people overall are on thin ice
+
 
 
 
