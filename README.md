@@ -1,5 +1,5 @@
 ### <p align="center"> A friend of mine is trying to gain money for his transition, if you can, please support him by buying a [comission!](https://x.com/rosesysss/status/2109422834728735057?s=20)
-### <p align="center"> I don't really do stuff anymore, [The rise and fall of Spamton G Spamton](https://archiveofourown.org/works/84337401/chapters/222445541) may become abandoned
+### <p align="center"> I don't really do stuff anymore, my fic The rise and fall of Spamton G Spamton is abandoned sorry, maybe in the future I'll remake it
 ### <p align="center"> Dropping info for now, soon I'll remake the whole page + straw and ata ok
 
 ---
